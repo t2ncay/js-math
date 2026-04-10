@@ -14,7 +14,7 @@
   "author": "",
   "license": "ISC",
   "dependencies": {
-    "mathjs": "^11.5.0",
+    "mathjs": "^15.2.0",
     "maths": "^0.1.0"
   }
 }
